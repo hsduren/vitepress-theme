@@ -24,6 +24,7 @@
     "index.ts",
     "config.ts",
     "types/**/*",
+    "shims/**/*",
     "components/**/*",
     "composables/**/*"
   ],
